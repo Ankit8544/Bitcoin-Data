@@ -1,0 +1,101 @@
+# -------------------------
+# Python / Flask Project
+# -------------------------
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Environments
+.env
+.env.local
+.env.*.backup
+venv/
+env/
+.venv/
+.pyenv/
+
+# Render build folders
+build/
+dist/
+*.egg-info/
+
+# VS Code settings
+.vscode/
+*.code-workspace
+
+# Pip cache
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Distribution / packaging
+.Python
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+
+# Logs
+*.log
+log/
+logs/
+
+# Local config files
+settings.json
+config.json
+
+# Mac system files
+.DS_Store
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# Uploaded / Generated files
+uploads/
+tmp/
+temp/
+
+# Jupyter (if used)
+.ipynb_checkpoints/
+
+# Cache
+*.cache
+.cache/
+__pypackages__/
+
+# IDE / Editor
+.idea/
+*.iml
+
+# Pytest / Coverage
+.coverage
+.cache
+pytest_cache/
+htmlcov/
+
+# Flask specific
+instance/
+*.db
+*.sqlite3
+*.sqlite
+
+# Ignore secrets
+secret.key
+api_keys.json
+
+# Render-specific
+render.yaml
+
+latest_matrix.csv
+latest_matrix.xlsx
+Example.py

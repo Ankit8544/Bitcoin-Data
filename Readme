@@ -1,0 +1,17 @@
+1. Ensure files in repo root: app.py, wsgi.py, requirements.txt, render.yaml (optional)
+2. Commit & push to GitHub:
+   git add .
+   git commit -m "Add Render deployment files"
+   git push origin main
+
+3. On Render dashboard:
+   - New → Web Service
+   - Connect your repo and branch
+   - Build command: (leave default or) pip install -r requirements.txt
+   - Start command: gunicorn wsgi:application --bind 0.0.0.0:$PORT --workers 1 --threads 4
+   - Set env var CSV_PATH to /tmp/latest_matrix.json (optional)
+   - Create service -> watch logs
+
+4. Test endpoints:
+   GET https://<your-render-url>/health
+   GET https://<your-render-url>/matrix
